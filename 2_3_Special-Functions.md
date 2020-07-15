@@ -3,15 +3,12 @@ Your notes about this part of the project, including acknowledgement, comments, 
 This part will mainly talk about the offence & defence switching function.
 
 # Table of Contents
-- [Governing Strategy Tree](#governing-strategy-tree)
   * [Motivation](#motivation)
   * [Application](#application)
   * [Trade-offs](#trade-offs)     
      - [Advantages](#advantages)
      - [Disadvantages](#disadvantages)
   * [Future improvements](#future-improvements)
-
-## Governing Strategy Tree  
 
 ### Motivation  
  - The motivation of implementing Offence/Defence switching function is that, by viewing the replays, we found in many situations the position of our offensive agent is more suitable for defence, and sometimes it's in the other way. To solve this problem, we decide to add this function.
